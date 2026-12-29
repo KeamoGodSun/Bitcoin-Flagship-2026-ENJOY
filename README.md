@@ -1,10 +1,21 @@
-# Bitcoin-Flagship-2026-ENJOY
-**Come for learning. Stay for life.** The Enjoy pillar transforms our technical and economic work in Randfontein into lived culture—bringing visitors, regional expos, and authentic documentary storytelling to the West Rand.
+Bitcoin Flagship 2026 — ENJOY
 
-## Culture, Travel & Storytelling
-- **Tours & Roadtrips:** Guided excursions connecting Randfontein hubs with West Rand lodges, solar mining sites, and cross-country routes to Cape Town.
-- **Expos & Hospitality Venues:** Regional trade showcases, community demonstrations, and partner gathering spaces on one unified venue calendar.
-- **Media, Doccie & Street Presence:** Documentary films, podcasts, local billboards, and physical merchant signage spotlighting real community builders.
+Culture, Travel & Public Visibility (HOUSE = pitch)
+Come for learning. Stay for life. The ENJOY wing turns our technical and economic work in Randfontein and the West Rand into lived community culture through regional travel, public showcases, and grassroots media.
 
-## Partnership Ask
-Join our 2026 Unified Venue Calendar, sponsor local billboards and signage, or co-produce an expo or docuseries episode.
+Culture, Travel & Visibility
+
+• Tours & Roadtrips: Guided excursions linking Randfontein hubs with West Rand lodges, solar mining sites, and cross-country routes toward Cape Town.
+• Expos & Hospitality Venues: Regional trade showcases, live tech demos, and partner gathering spaces coordinated on one shared venue calendar.
+• Media & Doccie: Documentary films, podcasts, and storytelling spotlighting local builders and merchants.
+• Digital Billboards & Signage: Rotating outdoor screens and physical merchant signage giving exposure across our education, commerce, and event verticals while creating an additional revenue stream from local businesses and aligned sponsors.
+
+Partnership Ask
+
+Join our 2026 venue calendar, book rotating billboard or signage slots across project fields, or co-produce an expo or documentary episode.
+
+Ecosystem Links
+
+• Main Hub: bitcoinflagship.com (hosted on Cloudflare)
+• LEARN: Youth tech, robotics, drones, power/mining, and financial literacy (Bitcoin-Flagship-2026-LEARN)
+• EARN: Local merchant rails, vouchers, and solar mining (Bitcoin-Flagship-2026-EARN)
